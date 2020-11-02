@@ -1,5 +1,5 @@
 Welcome to the Atenas wiki!
-Documentación ATENAS
+Explicación BBDD:
 
 - **AliasAccused**: `alias_accused.rb`, “Alias de acusado”, modelo que relaciona los múltiples alias que puede tener un imputado.*
 
