@@ -39,9 +39,9 @@ Documentación ATENAS
 > 1: Audiencia Control de Detención (ACD)
 > 2: Apercibido
 * `classification`: clasificación del procedimiento, puede ser:
-> 0: Flagrancia
-> 1: Orden de detención (ODP)
-> 2: Ambos
+1. 0: Flagrancia
+1. 1: Orden de detención (ODP)
+1. 2: Ambos
 
 
 - **Prosecutor**: `prosecutor.rb`, “Fiscal” modelo que contiene a los fiscales, sus atributos son:
@@ -69,12 +69,12 @@ Documentación ATENAS
 - **Notification**: `notification.rb`, “Notificación”, modelo que contiene las notificaciones del sistema, sus atributos:
 * `user`: clave foránea al usuario (User)
 * `notification_type`: tipo de notificación, puede ser:
-> 0: Llegó procedimiento creado al fiscal asignado
-> 1: Fiscal cerró un procedimiento
-> 2: Fiscal solicito más datos respecto a un procedimiento
-> 3: Carabinero respondió con más datos respecto a un procedimiento
-> 4: Fiscal editó un procedimiento 
-> 5: Has recibido un mensaje en un procedimiento
+1. 0: Llegó procedimiento creado al fiscal asignado
+1. 1: Fiscal cerró un procedimiento
+1. 2: Fiscal solicito más datos respecto a un procedimiento
+1. 3: Carabinero respondió con más datos respecto a un procedimiento
+1. 4: Fiscal editó un procedimiento 
+1. 5: Has recibido un mensaje en un procedimiento
 
 - **Prefecture**: `prefecture.rb`, “Región”, modelo que contiene las regiones, sus atributos son:
 * `name`:(Nombre)
@@ -84,9 +84,9 @@ Documentación ATENAS
 * `name `(Nombre)
 * `prefecture `: Clave foránea a región (Prefecture)
 * `police_type `: Tipo de comisaría, puede ser:
-> 1: Carabineros
-> 2: Brigada de investigación (PDI)
-> 10: Marítima
+1. 1: Carabineros
+1. 2: Brigada de investigación (PDI)
+1. 10: Marítima
 
 - **PoliceUnit**: `police_unit.rb`, “Unidad Policial”, modelo que contiene las unidades policiales.
 Atributos:
