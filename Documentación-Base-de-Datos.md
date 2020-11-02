@@ -1,5 +1,5 @@
-Welcome to the Atenas wiki!
-Explicación BBDD:
+
+Explicación modelo de la Base de Datos:
 ![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/naAdhO1.png)
 - **AliasAccused**: `alias_accused.rb`, “Alias de acusado”, modelo que relaciona los múltiples alias que puede tener un imputado.*
 
