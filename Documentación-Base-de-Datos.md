@@ -14,6 +14,7 @@ Explicación modelo de la Base de Datos:
 * `rut`: (Rut)
 * `birthday`: (Fecha de nacimiento)
 * `deceased`: (Fallecido)
+* `contact` : (Información de contacto)
 
 - **PersonInProcedure**: `person_in_procedure.rb`, “Persona en el procedimiento”, modelo que determina si la persona relacionada con el procedimiento es una víctima, testigo o imputado, esto es determinado por el integer rol :
 
