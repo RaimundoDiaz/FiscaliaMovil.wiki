@@ -1,6 +1,6 @@
 
 Explicación modelo de la Base de Datos:
-![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/naAdhO1.png)
+![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/loe9xZ8.png)
 - **AliasAccused**: `alias_accused.rb`, “Alias de acusado”, modelo que relaciona los múltiples alias que puede tener un imputado.*
 
 - **Crime**: `crime.rb`, “Crimen”, modelo que contiene todos los crímenes exportados desde la base de datos entregada por Carlos Martinez
