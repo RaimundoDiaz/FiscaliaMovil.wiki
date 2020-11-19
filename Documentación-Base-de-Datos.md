@@ -36,9 +36,9 @@ Explicación modelo de la Base de Datos:
 * `story`: historia del hecho
 * `involves_deceased`: booleano que señala si el procedimiento involucra fallecidos
 * `state`: estado actual del procedimiento, puede ser:
-* * 0: Pendiente
-* * 1: Audiencia Control de Detención (ACD)
-* * 2: Apercibido
+* * 0: Abierto
+* * 1: Cerrado
+* * 2: Borrador
 * `classification`: clasificación del procedimiento, puede ser:
 * * 0: Flagrancia
 * * 1: Orden de detención (ODP)
