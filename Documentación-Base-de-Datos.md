@@ -1,6 +1,6 @@
 
 Explicación modelo de la Base de Datos:
-![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/ko4NqAX.png)
+![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/fTkBcOR.png)
 - **AliasAccused**: `alias_accused.rb`, “Alias de acusado”, modelo que relaciona los múltiples alias que puede tener un imputado.*
 
 - **Crime**: `crime.rb`, “Crimen”, modelo que contiene todos los crímenes exportados desde la base de datos entregada por Carlos Martinez
@@ -34,6 +34,7 @@ Explicación modelo de la Base de Datos:
 * `police_in_charge`: clave foránea al policía a cargo (PoliceMan)
 * `address`: direccion del hecho
 * `story`: historia del hecho
+* `creator`: clave foránea al creador del procedimiento (User)
 * `involves_deceased`: booleano que señala si el procedimiento involucra fallecidos
 * `state`: estado actual del procedimiento, puede ser:
 * * 0: Abierto
@@ -53,7 +54,7 @@ Explicación modelo de la Base de Datos:
 - **User**: `user.rb`, “Usuario”, modelo que contiene a los usuarios que ingresen al sistema, sus atributos son:
 * `email`(correo de usuario) 
 * `police_unit`: clave foránea a unidad policial (PoliceUnit)
-* `local_prosecution`: clave foránea a fiscalía local (LocalProsecution)
+* `prosecutor`: clave foránea al fiscal (Prosecutor)
 
 - **Message**: `message.rb`, “Mensaje”, modelo que contiene los mensajes de los procedimientos, sus atributos:
 * `user`: Clave foránea al usuario (User)
