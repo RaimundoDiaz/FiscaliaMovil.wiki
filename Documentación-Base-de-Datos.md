@@ -1,6 +1,6 @@
 
 Explicación modelo de la Base de Datos:
-![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/loe9xZ8.png)
+![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/cE6AyEE.png)
 - **AliasAccused**: `alias_accused.rb`, “Alias de acusado”, modelo que relaciona los múltiples alias que puede tener un imputado.*
 
 - **Crime**: `crime.rb`, “Crimen”, modelo que contiene todos los crímenes exportados desde la base de datos entregada por Carlos Martinez
@@ -69,6 +69,7 @@ Explicación modelo de la Base de Datos:
 
 - **Notification**: `notification.rb`, “Notificación”, modelo que contiene las notificaciones del sistema, sus atributos:
 * `user`: clave foránea al usuario (User)
+* `seen`: booleano que muestra si la notificación ha sido vista o no. `True` = visto; `False` = No visto
 * `notification_type`: tipo de notificación, puede ser:
 * * 0: Llegó procedimiento creado al fiscal asignado
 * * 1: Fiscal cerró un procedimiento
