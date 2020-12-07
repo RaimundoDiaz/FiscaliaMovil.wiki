@@ -1,6 +1,6 @@
 
 Explicación modelo de la Base de Datos:
-![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/fTkBcOR.png)
+![Modelo Entidad Relación de Fiscalía Móvil](https://i.imgur.com/QJyBytX.png)
 
 **AliasAccused**: `alias_accused.rb`, “Alias de acusado”, modelo que relaciona los múltiples alias que puede tener un imputado.*
 * `alias`: Alias de la persona
